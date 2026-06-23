@@ -1,0 +1,74 @@
+{
+  "name": "@finnsky/design-tokens-to-ui-suite",
+  "version": "0.1.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "Transform DTCG (W3C Design Tokens) or Tokens Studio JSON into Drupal UI Suite / UI Skins artifacts via configurable mapping presets.",
+  "type": "module",
+  "license": "MIT",
+  "author": "iberdinsky-skilld <finnsky2010@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iberdinsky-skilld/design-tokens-to-ui-suite.git"
+  },
+  "homepage": "https://github.com/iberdinsky-skilld/design-tokens-to-ui-suite#readme",
+  "bugs": {
+    "url": "https://github.com/iberdinsky-skilld/design-tokens-to-ui-suite/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "tokens-to-ui-suite": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev": "tsup --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "design-tokens",
+    "dtcg",
+    "drupal",
+    "ui-suite",
+    "ui-skins",
+    "daisyui",
+    "css-variables"
+  ],
+  "dependencies": {
+    "@tokens-studio/sd-transforms": "^2.0.3",
+    "c12": "^3.3.4",
+    "commander": "^15.0.0",
+    "culori": "^4.0.2",
+    "jiti": "^2.7.0",
+    "style-dictionary": "^5.5.0",
+    "yaml": "^2.9.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/culori": "^4.0.1",
+    "@types/node": "^26.0.0",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.9"
+  }
+}

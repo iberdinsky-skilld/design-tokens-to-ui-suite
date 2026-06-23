@@ -1,0 +1,6 @@
+{
+  "color": {
+    "primary": { "value": "{color.brand}", "type": "color" },
+    "text": { "value": "{color.ink}", "type": "color" }
+  }
+}

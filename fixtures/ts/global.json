@@ -1,0 +1,10 @@
+{
+  "baseline": { "value": "4", "type": "spacing" },
+  "color": {
+    "brand": { "value": "#05A1B9", "type": "color" },
+    "ink": { "value": "#212529", "type": "color" }
+  },
+  "spacing": {
+    "m": { "value": "{baseline} * 6", "type": "spacing" }
+  }
+}
